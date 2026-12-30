@@ -32,7 +32,7 @@ app:
     mode: ${AI_MODE:mock}
     base-url: ${AI_API_BASE_URL:https://api.deepseek.com}
     api-key: ${AI_API_KEY:}
-    model: ${AI_MODEL:deepseek-chat}
+    model: ${AI_MODEL:deepseek-flash}
     timeout-ms: 10000
 
 springdoc:

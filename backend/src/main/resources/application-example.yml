@@ -9,4 +9,4 @@ app:
     mode: mock
     base-url: https://api.deepseek.com
     api-key: your_api_key_here
-    model: deepseek-chat
+    model: deepseek-flash
