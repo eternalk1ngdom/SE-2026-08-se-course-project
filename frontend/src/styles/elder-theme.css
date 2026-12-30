@@ -1,0 +1,36 @@
+/* 适老化高对比度大字号全局主题（负责人：陈敬涛可扩展细化） */
+:root {
+  --elder-bg: #f5f7fa;
+  --elder-card-bg: #ffffff;
+  --elder-text: #111827;
+  --elder-text-secondary: #374151;
+  --elder-primary: #0f4c81;
+  --elder-primary-hover: #0a365c;
+  --elder-danger: #b91c1c;
+  --elder-success: #166534;
+  --elder-border: #cbd5e1;
+  --elder-font-base: 20px;
+  --elder-font-lg: 24px;
+  --elder-font-xl: 28px;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Microsoft YaHei", "PingFang SC", sans-serif;
+  font-size: var(--elder-font-base);
+  line-height: 1.6;
+  color: var(--elder-text);
+  background-color: var(--elder-bg);
+}
+
+.elder-big-btn {
+  min-height: 52px;
+  font-size: 20px !important;
+  font-weight: 700 !important;
+  padding: 12px 24px !important;
+  border-radius: 10px !important;
+}
