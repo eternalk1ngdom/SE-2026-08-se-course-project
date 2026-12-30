@@ -16,6 +16,6 @@ public class AiProperties {
     private String mode = "mock";
     private String baseUrl = "https://api.deepseek.com";
     private String apiKey = "";
-    private String model = "deepseek-chat";
+    private String model = "deepseek-flash";
     private int timeoutMs = 10000;
 }
