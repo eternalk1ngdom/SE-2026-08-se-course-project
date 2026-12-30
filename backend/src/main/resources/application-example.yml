@@ -1,0 +1,12 @@
+# 复制本文件为 application-local.yml（已在 .gitignore 中忽略，切勿提交到公开仓库！）
+spring:
+  datasource:
+    username: root
+    password: your_mysql_password_here
+
+app:
+  ai:
+    mode: mock
+    base-url: https://api.deepseek.com
+    api-key: your_api_key_here
+    model: deepseek-chat
